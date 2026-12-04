@@ -70,7 +70,7 @@
                     },
                     {
                         "__typename": "ComponentFooterComponentsText",
-                        "Text": "*© 2025, Pacific Stucco & Construction LLC*     \n*All Rights Reserved*    \n   \n(541) 930-4262    \npac.stucco@gmail.com  ",
+                        "Text": "*© 2025, Pacific Stucco & Construction LLC*     \n*All Rights Reserved*    \n   \n(541) 301-4746    \npac.stucco@gmail.com  ",
                         "Space": 8
                     }
                 ],
@@ -403,7 +403,7 @@
                                 "type": "paragraph",
                                 "children": [
                                     {
-                                        "text": "(541) 930-4262",
+                                        "text": "(541) 301-4746",
                                         "type": "text"
                                     }
                                 ]
@@ -1152,7 +1152,7 @@
                                     "type": "paragraph",
                                     "children": [
                                         {
-                                            "text": "Phone: (541) 930-4262",
+                                            "text": "Phone: (541) 301-4746",
                                             "type": "text"
                                         }
                                     ]

@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "strapi": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/alexvilla/Projects/villa-sites-monorepo/villa-components/strapi-mcp/src/index.js"
+      ],
+      "env": {
+        "STRAPI_REST_ENDPOINT": "https://api.villawebsolutions.com/api",
+        "STRAPI_API_TOKEN": "${STRAPI_API_TOKEN}",
+        "ASSET_PIPELINE_TOKEN": "${ASSET_PIPELINE_TOKEN}"
+      },
+      "tools": ["ingest_asset_directory", "get_asset_ingestion_job"]
+    },
+    "strapi-mcp-official": {
+      "type": "http",
+      "url": "https://api.villawebsolutions.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${STRAPI_OFFICIAL_MCP_TOKEN}"
+      },
+      "tools": ["*"]
+    }
+  }
+}
